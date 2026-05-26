@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* 全局基础样式 */
+:root {
+  --background: #F5F6F8;
+  --foreground: #2B2B2B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* 品牌色 */
+  --color-primary: #E21B2D;
+  --color-primary-hover: #FF3347;
+  --color-bg-page: #F5F6F8;
+  --color-bg-card: #FFFFFF;
+  --color-text-main: #111111;
+  --color-text-body: #2B2B2B;
+  --color-text-muted: #6B7280;
+  --color-border-gray: #E5E7EB;
+  --color-header-dark: #111214;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+/* 雷达图 tooltip 样式 */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+
+/* 平滑过渡 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
